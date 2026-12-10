@@ -10,7 +10,9 @@ layout: default
       {%- if page.aka %}
       <p class="hero-aka">{{ page.aka }}</p>
       {%- endif %}
+      {%- if page.lead %}
       <p class="hero-lead">{{ page.lead }}</p>
+      {%- endif %}
       <ul class="hero-links" aria-label="Profiles and contact">
         <li><a class="pill" href="mailto:{{ a.email }}">{% include icon.html name="email" %}Email</a></li>
         <li><a class="pill" href="{{ a.scholar }}">{% include icon.html name="scholar" %}Google Scholar</a></li>
