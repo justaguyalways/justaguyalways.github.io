@@ -1,48 +1,43 @@
-# Logo strip under the header buttons, in display order.
+# Logo boxes under the header buttons, in display order.
 #
-#   logo    image in images/logos/
-#   w, h    the image's own width and height (only the ratio matters)
-#   size    displayed logo height in px on desktop; tune per logo so they look
-#           balanced next to each other (wordmarks small, round seals larger)
+# Each logo is a ready-made PNG in images/logos/ with its own white
+# background, so it looks the same in the dark and light themes.
+#
+#   w, h   displayed size in px (the PNG files are 3x this, for sharp screens).
+#          All boxes are 48px tall; the width follows the logo's shape.
 
 - name: Amazon
   url: "https://www.amazon.science/"
-  logo: /images/logos/amazon.svg
-  w: 603
-  h: 182
-  size: 28
+  logo: /images/logos/amazon.png
+  w: 94
+  h: 48
 
 - name: TikTok
   url: "https://www.tiktok.com/"
-  logo: /images/logos/tiktok.svg
-  w: 1000
-  h: 291
-  size: 28
+  logo: /images/logos/tiktok.png
+  w: 96
+  h: 48
 
 - name: Carnegie Mellon University
   url: "https://www.cmu.edu/"
-  logo: /images/logos/cmu.svg
-  w: 576
-  h: 101
-  size: 21
+  logo: /images/logos/cmu.png
+  w: 110
+  h: 48
 
 - name: University of Southern California
   url: "https://www.usc.edu/"
-  logo: /images/logos/usc.svg
-  w: 283
-  h: 61
-  size: 33
+  logo: /images/logos/usc.png
+  w: 126
+  h: 48
 
 - name: Indian Institute of Science
   url: "https://iisc.ac.in/"
-  logo: /images/logos/iisc.svg
-  w: 987
-  h: 880
-  size: 48
+  logo: /images/logos/iisc.png
+  w: 57
+  h: 48
 
 - name: Indian Institute of Technology Patna
   url: "https://www.iitp.ac.in/"
   logo: /images/logos/iit-patna.png
-  w: 220
-  h: 220
-  size: 48
+  w: 52
+  h: 48
