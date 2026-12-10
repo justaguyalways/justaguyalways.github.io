@@ -19,18 +19,15 @@
 <meta property="og:image" content="{{ site.author.photo | absolute_url }}">
 <meta name="twitter:card" content="summary">
 
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0b0b0c">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 
-<!-- Apply the saved (or system) colour theme before first paint. -->
+<!-- Dark is the default theme; apply a saved choice before first paint. -->
 <script>
   (function () {
     var theme = null;
     try { theme = localStorage.getItem("theme"); } catch (e) {}
-    if (theme !== "light" && theme !== "dark") {
-      theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-    }
+    if (theme !== "light") theme = "dark";
     document.documentElement.setAttribute("data-theme", theme);
   })();
 </script>

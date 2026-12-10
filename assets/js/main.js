@@ -17,7 +17,15 @@
     if (src && counter.getAttribute("src") !== src) counter.setAttribute("src", src);
   }
 
+  // --- Browser chrome colour follows the theme ---
+  var themeColor = document.querySelector('meta[name="theme-color"]');
+
+  function syncThemeColor() {
+    if (themeColor) themeColor.setAttribute("content", currentTheme() === "dark" ? "#0b0b0c" : "#ffffff");
+  }
+
   syncCounter();
+  syncThemeColor();
 
   // --- Theme toggle ---
   var toggle = document.querySelector(".theme-toggle");
@@ -32,24 +40,8 @@
         /* storage unavailable: the choice lasts for this page only */
       }
       syncCounter();
+      syncThemeColor();
     });
-  }
-
-  // Follow system changes until the visitor picks a theme explicitly.
-  if (window.matchMedia) {
-    var media = window.matchMedia("(prefers-color-scheme: dark)");
-    var onSystemChange = function (event) {
-      var saved = null;
-      try {
-        saved = localStorage.getItem("theme");
-      } catch (e) {
-        /* ignore */
-      }
-      if (saved === "light" || saved === "dark") return;
-      root.setAttribute("data-theme", event.matches ? "dark" : "light");
-      syncCounter();
-    };
-    if (media.addEventListener) media.addEventListener("change", onSystemChange);
   }
 
   // --- Highlight the section currently in view (home page only) ---
