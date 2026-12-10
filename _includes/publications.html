@@ -1,0 +1,39 @@
+{%- comment -%} Publication list, rendered from _data/publications.yml {%- endcomment -%}
+{%- assign me = site.author.pub_name -%}
+{%- capture me_html -%}<strong class="me">{{ me }}</strong>{%- endcapture -%}
+<ul class="rows pubs">
+  {%- for pub in site.data.publications %}
+  <li class="row pub">
+    <div class="row-label">
+      <span class="venue-short">{{ pub.venue_short }}</span>
+      <span class="venue-year">{{ pub.year }}</span>
+    </div>
+    <div class="row-body">
+      <h3 class="pub-title">
+        {%- if pub.links and pub.links.first -%}
+        <a href="{{ pub.links.first.url }}">{{ pub.title }}</a>
+        {%- else -%}
+        {{ pub.title }}
+        {%- endif -%}
+      </h3>
+      <p class="pub-authors">{{ pub.authors | replace: me, me_html | replace: "*", "<sup>*</sup>" }}</p>
+      <p class="pub-venue">
+        <em>{{ pub.venue }}</em>, {{ pub.year }}
+        {%- if pub.details %} · {{ pub.details }}{% endif %}
+        {%- if pub.badge %} <span class="badge">{{ pub.badge }}</span>{% endif %}
+      </p>
+      {%- if pub.note %}
+      <p class="pub-note">{{ pub.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      {%- endif %}
+      {%- if pub.links %}
+      <p class="pub-links">
+        {%- for link in pub.links %}
+        <a class="chip" href="{{ link.url }}">{{ link.label }}{% include icon.html name="arrow" %}</a>
+        {%- endfor %}
+      </p>
+      {%- endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ul>
+<p class="footnote"><sup>*</sup> Equal contribution.</p>

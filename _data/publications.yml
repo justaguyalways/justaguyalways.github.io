@@ -1,0 +1,98 @@
+# Publications, newest first. To add a paper, copy an entry and edit it.
+#
+#   venue_short  short label shown in the left column (e.g. "ACL Findings")
+#   type         Journal | Conference | Workshop | Preprint
+#   badge        optional highlight (e.g. "Oral")
+#   note         optional one-line remark (Markdown allowed)
+#   links        any number of {label, url} buttons; the first one is also
+#                used as the link on the paper title
+#   authors      mark equal contribution with a trailing * on the name
+
+- title: "A Stochastic Optimization Framework for Private and Fair Learning from Decentralized Data"
+  authors: "Devansh Gupta, A. S. Poornash, Andrew Lowy, Meisam Razaviyayn"
+  venue: "Transactions on Machine Learning Research (TMLR)"
+  venue_short: "TMLR"
+  year: 2026
+  type: Journal
+  note: "An earlier version appeared at the [PPAI Workshop at AAAI 2025](https://ppai-workshop.github.io/)."
+  links:
+    - label: Paper
+      url: "https://openreview.net/forum?id=ClAkvLjKr6"
+    - label: arXiv
+      url: "https://arxiv.org/abs/2411.07889"
+    - label: Code
+      url: "https://github.com/justaguyalways/Stochastic-Federated-Differentially-Private-and-Fair-Learning"
+
+- title: "Small Models, Big Picture! A Language Model Augmentation for Enhanced Reader-Aware Summarization"
+  authors: "Raghvendra Kumar, A. S. Poornash, Sriparna Saha"
+  venue: "European Conference on Information Retrieval (ECIR)"
+  venue_short: "ECIR"
+  year: 2026
+  type: Conference
+  details: "Advances in Information Retrieval, LNCS, Springer, pp. 193–209"
+  links:
+    - label: Paper
+      url: "https://link.springer.com/chapter/10.1007/978-3-032-21289-4_13"
+
+- title: "Seeing Beyond Words: Multimodal Aspect-Level Complaint Detection in Ecommerce Videos"
+  authors: "A. S. Poornash*, Rishikesh Devanathan*, Apoorva Singh*, Sriparna Saha"
+  venue: "ACM International Conference on Multimedia (ACM MM)"
+  venue_short: "ACM MM"
+  year: 2024
+  type: Conference
+  badge: "Oral"
+  links:
+    - label: Paper
+      url: "https://dl.acm.org/doi/10.1145/3664647.3681595"
+    - label: Code
+      url: "https://github.com/justaguyalways/MAACA-ACM-MM-24"
+
+- title: "ToxVI: A Multimodal LLM-based Framework for Generating Intervention in Toxic Code-Mixed Videos"
+  authors: "A. S. Poornash*, Krishanu Maity*, Sriparna Saha, Kitsuchart Pasupa"
+  venue: "ACM International Conference on Information and Knowledge Management (CIKM)"
+  venue_short: "CIKM"
+  year: 2024
+  type: Conference
+  links:
+    - label: Paper
+      url: "https://dl.acm.org/doi/10.1145/3627673.3680004"
+    - label: Code
+      url: "https://github.com/justaguyalways/Code-Mixed-Hinglish-Intervention-CIKM-2024/"
+
+- title: "ToxVidLM: A Multimodal Framework for Toxicity Detection in Code-Mixed Videos"
+  authors: "A. S. Poornash*, Krishanu Maity*, Sriparna Saha, Pushpak Bhattacharyya"
+  venue: "Findings of the Association for Computational Linguistics (ACL)"
+  venue_short: "ACL Findings"
+  year: 2024
+  type: Conference
+  links:
+    - label: Paper
+      url: "https://aclanthology.org/2024.findings-acl.663"
+    - label: Code
+      url: "https://github.com/justaguyalways/ToxVidLM_ACL_2024/tree/main"
+
+- title: "HateThaiSent: Sentiment-Aided Hate Speech Detection in Thai Language"
+  authors: "A. S. Poornash*, Krishanu Maity*, Shaubhik Bhattacharya, Salisa Phosit, Sawarod Kongsamlit, Sriparna Saha, Kitsuchart Pasupa"
+  venue: "IEEE Transactions on Computational Social Systems (TCSS)"
+  venue_short: "IEEE TCSS"
+  year: 2024
+  type: Journal
+  details: "vol. 11, no. 5, pp. 5714–5727"
+  links:
+    - label: Paper
+      url: "https://ieeexplore.ieee.org/document/10494986"
+    - label: Code
+      url: "https://github.com/dsmlr/HateThaiSent"
+
+- title: "APTSumm at BioLaySumm Task 1: Biomedical Breakdown, Improving Readability by Relevancy Based Selection"
+  authors: "A. S. Poornash, Atharva Deshmukh, Archit Sharma, Sriparna Saha"
+  venue: "BioNLP Workshop at ACL"
+  venue_short: "BioNLP @ ACL"
+  year: 2023
+  type: Workshop
+  note: "Our team APTSumm placed 2nd on the readability metrics of the BioLaySumm shared task leaderboard."
+  links:
+    - label: Paper
+      url: "https://aclanthology.org/2023.bionlp-1.61"
+    - label: Shared Task
+      url: "https://biolaysumm.org/2023/"

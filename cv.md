@@ -1,9 +1,15 @@
 ---
 layout: page
-title: CV
+title: Curriculum Vitae
 permalink: /cv
-order: 4
+description: Curriculum vitae of Poornash Anandan Sangeetha (A. S. Poornash).
 ---
 
-Download [CV](/files/CV-25.pdf). Last updated July 2025.   
-<iframe src="https://justaguyalways.github.io/files/CV-25.pdf" width="800" height="800"> </iframe>
+<p class="page-actions">
+  <a class="pill" href="{{ site.author.cv | relative_url }}">{% include icon.html name="cv" %}Download CV (PDF)</a>
+  <span class="muted">Last updated {{ site.author.cv_updated }}</span>
+</p>
+
+<div class="pdf-frame">
+  <iframe src="{{ site.author.cv | relative_url }}" title="CV of {{ site.author.name | escape }}" loading="lazy"></iframe>
+</div>

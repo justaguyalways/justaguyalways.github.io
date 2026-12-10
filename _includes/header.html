@@ -1,0 +1,20 @@
+{%- assign home = "/" | relative_url -%}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ home }}" aria-label="{{ site.author.name | escape }} — home">
+      <span class="brand-mark" aria-hidden="true"></span>{{ site.author.pub_name }}
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="{{ home }}#about" data-section="about">About</a>
+      <a href="{{ home }}#news" data-section="news">News</a>
+      <a href="{{ home }}#publications" data-section="publications">Publications</a>
+      <a href="{{ home }}#experience" data-section="experience">Experience</a>
+      <a href="{{ home }}#honors" data-section="honors">Honors</a>
+      <a href="{{ site.author.cv | relative_url }}">CV</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">
+      {%- include icon.html name="sun" -%}
+      {%- include icon.html name="moon" -%}
+    </button>
+  </div>
+</header>

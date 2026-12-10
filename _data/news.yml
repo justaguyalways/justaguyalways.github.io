@@ -1,0 +1,74 @@
+# News, newest first. To add an item, copy an entry to the top and edit it.
+# `text` accepts Markdown (**bold**, [links](https://...)).
+# The home page shows the first five items; the rest fold under "Earlier news".
+
+- date: "Sep 2026"
+  text: >-
+    Our paper "A Stochastic Optimization Framework for Private and Fair
+    Learning from Decentralized Data" was accepted to
+    [**Transactions on Machine Learning Research (TMLR)**](https://openreview.net/forum?id=ClAkvLjKr6).
+    This work grew out of my research fellowship at USC.
+
+- date: "Mar 2026"
+  text: >-
+    Paper titled "Small Models, Big Picture! A Language Model Augmentation for
+    Enhanced Reader-Aware Summarization" published at
+    [**ECIR 2026**](https://link.springer.com/chapter/10.1007/978-3-032-21289-4_13).
+
+- date: "Jan 2025"
+  text: >-
+    Started my internship as an Applied Scientist Intern with the
+    **Amazon Global Store Tech** team in Noida, India. Curious to explore the
+    industrial side of ML!
+
+- date: "Dec 2024"
+  text: >-
+    An initial version of my paper "A Stochastic Optimization Framework for
+    Private and Fair Learning from Decentralized Data" was accepted at the
+    **PPAI Workshop @ AAAI 2025**. This work was a result of my research
+    fellowship at USC.
+
+- date: "Oct 2024"
+  text: >-
+    My team, ***DBkaScam***, placed **6th** among **20,000+** teams in the
+    **Amazon ML Challenge 2024**. Check out our
+    [winning solution](https://www.canva.com/design/DAGRau30tRI/06v7kPdBwb99GDjsiv1fcg/edit?utm_content=DAGRau30tRI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
+
+- date: "Jul 2024"
+  text: >-
+    Paper titled "Seeing Beyond Words: Multimodal Aspect-Level Complaint
+    Detection in Ecommerce Videos" accepted at **ACM MM 2024** as an
+    **Oral Presentation** (<3% acceptance rate).
+
+- date: "Jun 2024"
+  text: >-
+    Paper titled "ToxVI: A Multimodal LLM-based Framework for Generating
+    Intervention in Toxic Code-Mixed Videos" accepted at **CIKM 2024**. This
+    extends our earlier ACL work to further mitigate the spread of toxic posts
+    on social media.
+
+- date: "May 2024"
+  text: >-
+    Started my internship at the ODDS Research Group at **USC** as one of the
+    **15 IUSSTF-Viterbi Research Scholars** selected from across India.
+    Looking forward to a great summer in Los Angeles!
+
+- date: "May 2024"
+  text: >-
+    Paper titled "ToxVidLM: A Multimodal Framework for Toxicity Detection in
+    Code-Mixed Videos" accepted at the **Findings of ACL 2024**. See you in
+    **Thailand**!
+
+- date: "Apr 2024"
+  text: >-
+    Paper titled "HateThaiSent: Sentiment-Aided Hate Speech Detection in Thai
+    Language" published in **IEEE Transactions on Computational Social Systems
+    (IEEE TCSS)**. This work was done as part of my research internship at
+    [KMITL, Thailand](https://www.kmitl.ac.th/).
+
+- date: "May 2023"
+  text: >-
+    Paper titled "APTSumm at BioLaySumm Task 1: Biomedical Breakdown,
+    Improving Readability by Relevancy Based Selection" accepted to the
+    **BioNLP Workshop @ ACL 2023**. This was my **first-ever research
+    project**.

@@ -1,39 +1,38 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
+# Site settings — edit these to change the name, tagline and profile links
+# shown across the site. Content lives in index.md and in _data/*.yml.
 
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
-title: Poornash Anandan Sangeetha 
+title: Poornash Anandan Sangeetha
+tagline: M.S. in Machine Learning · Carnegie Mellon University
+description: >-
+  Poornash Anandan Sangeetha (A. S. Poornash) is an M.S. student in Machine
+  Learning at Carnegie Mellon University working on natural language
+  processing, multimodal learning, and trustworthy machine learning.
+url: "https://justaguyalways.github.io"
+baseurl: ""
 
-description: >- # this means to ignore newlines until "baseurl:"
-  Homepage
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+author:
+  name: Poornash Anandan Sangeetha
+  pub_name: A. S. Poornash # highlighted in author lists
+  email: poornash_2101cs01@iitp.ac.in
+  scholar: "https://scholar.google.co.in/citations?user=clThLIwAAAAJ&hl=en"
+  github: "https://github.com/justaguyalways"
+  linkedin: "https://www.linkedin.com/in/a-s-poornash/"
+  cv: /files/CV-25.pdf
+  cv_updated: July 2025
+  photo: /images/profile_pic.jpeg
+
 # Build settings
 markdown: kramdown
+kramdown:
+  input: GFM
 
-theme: minima
-plugins:
-  - jekyll-feed
-
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - vendor
+  - .claude
+  - files/Readme.md
+  - images/Readme.md
+  - images/me

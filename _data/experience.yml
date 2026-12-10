@@ -1,0 +1,53 @@
+# Experience, newest first. `desc` is optional and accepts Markdown.
+
+- role: Machine Learning Intern
+  org: TikTok
+  org_url: "https://www.tiktok.com/"
+  meta: "Recommendation Algorithms · Bay Area, CA"
+  period: "Summer 2026"
+
+- role: Machine Learning Intern
+  org: Amazon Applied Science
+  org_url: "https://www.amazon.science/"
+  meta: "Global Store Tech · Noida, India"
+  period: "Jan – Jul 2025"
+  desc: >-
+    Developed automated workflows for vision-language product matching,
+    achieving over 90% reduction in manual review time and significant gains
+    in classification metrics.
+
+- role: Research Intern
+  org: ODDS Research Group, University of Southern California
+  meta: "IUSSTF-Viterbi India Scholar · Los Angeles, CA"
+  period: "May – Jul 2024"
+  desc: >-
+    Worked with [Prof. Meisam Razaviyayn](https://sites.usc.edu/razaviyayn/)
+    on private, fair, and federated machine learning; this work was later
+    published in TMLR.
+
+- role: Research Intern
+  org: King Mongkut's Institute of Technology Ladkrabang (KMITL), Thailand
+  org_url: "https://www.kmitl.ac.th/"
+  period: "Apr 2023 – Apr 2024"
+  desc: >-
+    Worked with [Prof. Kitsuchart Pasupa](https://www.it.kmitl.ac.th/~kitsuchart/)
+    on sentiment-aided hate speech detection for low-resource languages such
+    as Thai, published in IEEE TCSS.
+
+- role: Research Intern
+  org: Medical Imaging Group, Indian Institute of Science (IISc)
+  meta: "Bangalore, India"
+  period: "May – Jul 2023"
+  desc: >-
+    Worked with Prof. Phaneendra K. Yalavarthy on median nerve detection and
+    segmentation in ultrasound videos for carpal tunnel syndrome diagnosis.
+
+- role: Undergraduate Researcher
+  org: AI-NLP-ML Group, IIT Patna
+  org_url: "https://www.iitp.ac.in/"
+  meta: "Undergraduate thesis · Patna, India"
+  period: "2023 – 2025"
+  desc: >-
+    Worked with [Prof. Sriparna Saha](https://www.iitp.ac.in/~sriparna/) on
+    NLP and multimodal learning, including toxicity detection in code-mixed
+    videos, complaint detection, and summarization.

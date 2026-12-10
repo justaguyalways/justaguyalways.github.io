@@ -1,0 +1,33 @@
+# Honors and awards, newest first. `desc` accepts Markdown.
+
+- year: 2025
+  title: "President of India Gold Medal"
+  desc: "Institute Rank 1 in the graduating class of 2025 at IIT Patna (GPA 9.71/10)."
+
+- year: 2024
+  title: "Amazon ML Challenge 2024 — 6th place"
+  desc: "Ranked 6th among 20,000+ teams (75,000+ participants) with team DBkaScam."
+
+- year: 2024
+  title: "IUSSTF-Viterbi India Scholar"
+  desc: "One of 15 students selected from across India to conduct research at the University of Southern California."
+
+- year: 2024
+  title: "MITACS Globalink Research Internship"
+  desc: "Awarded to conduct research at the University of Alberta, Canada."
+
+- year: 2024
+  title: "DAAD-WISE Research Fellowship"
+  desc: "Awarded to conduct research at TU Darmstadt, Germany."
+
+- year: 2023
+  title: "Inter IIT Tech Meet 11.0 — 1st place"
+  desc: "Won the DevRev domain-specific question answering challenge among all IITs ([code](https://github.com/justaguyalways/Domain-Specific-Question-Answering-DevRev))."
+
+- year: 2023
+  title: "SPARK Fellowship"
+  desc: "Selected for the summer research program of IIT Roorkee."
+
+- year: 2021
+  title: "KVPY-SX Fellow"
+  desc: "Research fellowship awarded by the Department of Science & Technology, Government of India (All India Rank 517)."
