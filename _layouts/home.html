@@ -1,0 +1,147 @@
+---
+layout: default
+---
+{%- assign a = site.author -%}
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">{{ site.tagline }}</p>
+      <h1 class="hero-name">{{ a.name }}</h1>
+      {%- if page.aka %}
+      <p class="hero-aka">{{ page.aka }}</p>
+      {%- endif %}
+      <p class="hero-lead">{{ page.lead }}</p>
+      <ul class="hero-links" aria-label="Profiles and contact">
+        <li><a class="pill" href="mailto:{{ a.email }}">{% include icon.html name="email" %}Email</a></li>
+        <li><a class="pill" href="{{ a.scholar }}">{% include icon.html name="scholar" %}Google Scholar</a></li>
+        <li><a class="pill" href="{{ a.github }}">{% include icon.html name="github" %}GitHub</a></li>
+        <li><a class="pill" href="{{ a.linkedin }}">{% include icon.html name="linkedin" %}LinkedIn</a></li>
+        <li><a class="pill" href="{{ a.cv | relative_url }}">{% include icon.html name="cv" %}CV</a></li>
+      </ul>
+    </div>
+    <figure class="portrait">
+      <img src="{{ a.photo | relative_url }}" alt="Portrait of {{ a.name | escape }}" width="543" height="421" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <h2 class="section-title" id="about-title">About</h2>
+    <div class="about">
+      <div class="prose">
+{{ content }}
+      </div>
+      <aside class="about-aside" aria-label="At a glance">
+        {%- if page.interests %}
+        <div class="aside-block">
+          <h3>Research interests</h3>
+          <ul class="tags">
+            {%- for interest in page.interests %}
+            <li>{{ interest }}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
+        <div class="aside-block">
+          <h3>Education</h3>
+          <ul class="edu">
+            {%- for e in site.data.education %}
+            <li>
+              <span class="edu-school">{% if e.school_url %}<a href="{{ e.school_url }}">{{ e.school }}</a>{% else %}{{ e.school }}{% endif %}</span>
+              <span class="edu-degree">{{ e.degree }}</span>
+              <span class="edu-meta">{{ e.period }}{% if e.note %} · {{ e.note }}{% endif %}</span>
+            </li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- if page.beyond %}
+        <div class="aside-block">
+          <h3>Beyond research</h3>
+          <ul class="beyond">
+            {%- for item in page.beyond %}
+            <li>{{ item | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endif %}
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="news" aria-labelledby="news-title">
+  <div class="container">
+    <h2 class="section-title" id="news-title">News</h2>
+    {%- assign news_shown = 5 %}
+    <ul class="rows news">
+      {%- for item in site.data.news limit: news_shown %}
+      <li class="row">
+        <div class="row-label"><span class="row-date">{{ item.date }}</span></div>
+        <div class="row-body">{{ item.text | markdownify }}</div>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- if site.data.news.size > news_shown %}
+    <details class="more">
+      <summary>Earlier news</summary>
+      <ul class="rows news">
+        {%- for item in site.data.news offset: news_shown %}
+        <li class="row">
+          <div class="row-label"><span class="row-date">{{ item.date }}</span></div>
+          <div class="row-body">{{ item.text | markdownify }}</div>
+        </li>
+        {%- endfor %}
+      </ul>
+    </details>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="section" id="publications" aria-labelledby="publications-title">
+  <div class="container">
+    <h2 class="section-title" id="publications-title">Publications</h2>
+    {% include publications.html %}
+  </div>
+</section>
+
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="container">
+    <h2 class="section-title" id="experience-title">Experience</h2>
+    <ul class="rows xp">
+      {%- for x in site.data.experience %}
+      <li class="row">
+        <div class="row-label"><span class="row-date">{{ x.period }}</span></div>
+        <div class="row-body">
+          <h3 class="xp-title">{{ x.role }} <span class="xp-sep" aria-hidden="true">·</span> {% if x.org_url %}<a href="{{ x.org_url }}">{{ x.org }}</a>{% else %}{{ x.org }}{% endif %}</h3>
+          {%- if x.meta %}
+          <p class="xp-meta">{{ x.meta }}</p>
+          {%- endif %}
+          {%- if x.desc %}
+          <div class="xp-desc">{{ x.desc | markdownify }}</div>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="honors" aria-labelledby="honors-title">
+  <div class="container">
+    <h2 class="section-title" id="honors-title">Honors &amp; Awards</h2>
+    <ul class="rows honors">
+      {%- for h in site.data.honors %}
+      <li class="row">
+        <div class="row-label"><span class="row-date">{{ h.year }}</span></div>
+        <div class="row-body">
+          <h3 class="honor-title">{{ h.title }}</h3>
+          {%- if h.desc %}
+          <p class="honor-desc">{{ h.desc | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>

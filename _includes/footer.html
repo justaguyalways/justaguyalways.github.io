@@ -1,0 +1,16 @@
+{%- assign counter = "https://s11.flagcounter.com/count2/HojU" -%}
+{%- assign counter_opts = "columns_5/maxflags_10/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" -%}
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-meta">
+      <p>© {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
+      <p class="muted">Last updated {{ site.time | date: "%B %Y" }}</p>
+    </div>
+    <a class="flag-counter" href="https://info.flagcounter.com/HojU" aria-label="Visitor flag counter">
+      <img alt="Visitors by country" loading="lazy"
+           data-light="{{ counter }}/bg_FFFFFF/txt_57534E/border_FFFFFF/{{ counter_opts }}"
+           data-dark="{{ counter }}/bg_0B0B0C/txt_A1A1AA/border_0B0B0C/{{ counter_opts }}">
+      <noscript><img src="{{ counter }}/bg_FFFFFF/txt_57534E/border_FFFFFF/{{ counter_opts }}" alt="Visitors by country"></noscript>
+    </a>
+  </div>
+</footer>

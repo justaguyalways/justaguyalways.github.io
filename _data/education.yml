@@ -1,0 +1,12 @@
+# Education, newest first (shown in the sidebar of the About section).
+
+- school: Carnegie Mellon University
+  school_url: "https://www.cmu.edu/"
+  degree: "M.S. in Machine Learning"
+  period: "2025 – 2027"
+
+- school: Indian Institute of Technology Patna
+  school_url: "https://www.iitp.ac.in/"
+  degree: "B.Tech. in Computer Science and Engineering"
+  period: "2021 – 2025"
+  note: "GPA 9.71/10 · Institute Rank 1"
