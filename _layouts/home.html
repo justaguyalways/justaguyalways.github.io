@@ -24,6 +24,17 @@ layout: default
     <figure class="portrait">
       <img src="{{ a.photo | relative_url }}" alt="Portrait of {{ a.name | escape }}" width="543" height="421" fetchpriority="high">
     </figure>
+    {%- if site.data.affiliations %}
+    <ul class="affiliations" aria-label="Affiliations">
+      {%- for org in site.data.affiliations %}
+      <li>
+        <a href="{{ org.url }}" title="{{ org.name | escape }}" style="--logo-h: {{ org.size | default: 28 }}">
+          <img src="{{ org.logo | relative_url }}" alt="{{ org.name | escape }}" width="{{ org.w }}" height="{{ org.h }}" loading="lazy">
+        </a>
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
   </div>
 </section>
 
