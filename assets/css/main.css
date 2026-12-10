@@ -17,6 +17,7 @@
   --accent-bright: #ea580c;
   --accent-soft: #fdeee3;
   --header-bg: rgba(255, 255, 255, 0.86);
+  --glow: rgba(234, 88, 12, 0.1);
   --shadow: 0 1px 2px rgba(28, 25, 23, 0.05), 0 12px 32px rgba(28, 25, 23, 0.1);
 
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -42,6 +43,7 @@
   --accent-bright: #f97316;
   --accent-soft: rgba(249, 115, 22, 0.14);
   --header-bg: rgba(11, 11, 12, 0.82);
+  --glow: rgba(249, 115, 22, 0.17);
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.5);
 
   color-scheme: dark;
@@ -61,6 +63,7 @@
     --accent-bright: #f97316;
     --accent-soft: rgba(249, 115, 22, 0.14);
     --header-bg: rgba(11, 11, 12, 0.82);
+    --glow: rgba(249, 115, 22, 0.17);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.5);
 
     color-scheme: dark;
@@ -308,8 +311,42 @@ sup {
 /* ---------- Hero ---------- */
 
 .hero {
+  position: relative;
+  isolation: isolate;
   padding-block: 4.5rem 2.5rem;
 }
+
+/* Soft orange glow behind the portrait. */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(44rem 26rem at 86% 6%, var(--glow), transparent 70%);
+  pointer-events: none;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero-text > *,
+.portrait {
+  animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hero-text > :nth-child(2) { animation-delay: 0.06s; }
+.hero-text > :nth-child(3) { animation-delay: 0.12s; }
+.hero-text > :nth-child(4) { animation-delay: 0.18s; }
+.hero-text > :nth-child(5) { animation-delay: 0.24s; }
+.portrait { animation-delay: 0.15s; }
 
 .hero-inner {
   display: grid;
@@ -395,6 +432,11 @@ sup {
   transform: translate(0.85rem, 0.85rem);
   border: 2px solid var(--accent-bright);
   border-radius: var(--radius);
+  transition: transform 0.3s ease;
+}
+
+.portrait:hover::before {
+  transform: translate(0.5rem, 0.5rem);
 }
 
 .portrait img {
@@ -1033,6 +1075,7 @@ sup {
   *,
   *::before,
   *::after {
+    animation: none !important;
     transition: none !important;
   }
 }
