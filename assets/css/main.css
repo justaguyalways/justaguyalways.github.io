@@ -350,7 +350,7 @@ sup {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  gap: 3rem;
+  gap: 2.25rem 3rem;
 }
 
 .eyebrow {
@@ -444,6 +444,67 @@ sup {
   object-fit: cover;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
+}
+
+/* Logo strip under the header buttons. White tiles keep every logo's own
+   colours readable in both themes. */
+.affiliations {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) 0.3s both;
+}
+
+.affiliations a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 4rem;
+  padding-inline: 1.25rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: #ffffff;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.affiliations a:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-bright);
+  box-shadow: 0 6px 18px rgba(234, 88, 12, 0.22);
+}
+
+.affiliations img {
+  width: auto;
+  max-width: none;
+  height: calc(var(--logo-h, 28) * 1px);
+}
+
+@media (max-width: 62rem) {
+  .affiliations a {
+    height: 3.5rem;
+    padding-inline: 0.9rem;
+  }
+
+  .affiliations img {
+    height: calc(var(--logo-h, 28) * 0.82px);
+  }
+}
+
+@media (max-width: 48rem) {
+  .affiliations {
+    gap: 0.5rem;
+  }
+
+  .affiliations a {
+    height: 3rem;
+    padding-inline: 0.8rem;
+    border-radius: 10px;
+  }
+
+  .affiliations img {
+    height: calc(var(--logo-h, 28) * 0.72px);
+  }
 }
 
 /* ---------- Sections ---------- */

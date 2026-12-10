@@ -17,6 +17,7 @@ few-line edit to one file.
 | Experience                          | `_data/experience.yml`                 |
 | Honors and awards                   | `_data/honors.yml`                     |
 | Education                           | `_data/education.yml`                  |
+| Logo strip under the header buttons | `_data/affiliations.yml` (order = display order; images in `images/logos/`) |
 | Name, email, profile links, CV file | `_config.yml`                          |
 
 Each data file starts with a short comment describing its fields. To publish a
