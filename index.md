@@ -3,7 +3,7 @@ layout: home
 title: Home
 # Short line under the name. Optional extras: `lead` (an intro sentence in the
 # header) and `interests` (a list shown in the About sidebar).
-aka: "I publish as <strong>A. S. Poornash</strong>"
+aka: "AKA <strong>A. S. Poornash</strong>"
 beyond:
   - "Avid puzzle solver and competitive [speedcuber](https://en.wikipedia.org/wiki/Speedcubing) ([WCA profile](https://www.worldcubeassociation.org/persons/2017ANAN08))."
   - "Quite a philosopher myself. I speak 4 languages."
