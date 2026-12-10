@@ -27,8 +27,9 @@ new CV, add the PDF to `files/` and update `cv` and `cv_updated` in
 
 - `_layouts/` and `_includes/` hold the page templates.
 - `assets/css/main.css` holds all styling. The colours are defined once at the
-  top as variables, for the light (white and orange) and dark (black and
-  orange) themes.
+  top as variables, for the dark (black and orange) and light (white and
+  orange) themes. Dark is the default; the header toggle switches themes and
+  remembers the visitor's choice.
 - `assets/js/main.js` handles the theme toggle and the navigation highlight.
 
 ## Previewing locally
