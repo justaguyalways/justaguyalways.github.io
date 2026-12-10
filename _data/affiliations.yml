@@ -4,40 +4,40 @@
 # background, so it looks the same in the dark and light themes.
 #
 #   w, h   displayed size in px (the PNG files are 3x this, for sharp screens).
-#          All boxes are 48px tall; the width follows the logo's shape.
+#          All boxes are 46px tall; the width follows the logo's shape.
 
 - name: Amazon
   url: "https://www.amazon.science/"
   logo: /images/logos/amazon.png
-  w: 94
-  h: 48
+  w: 86
+  h: 46
 
 - name: TikTok
   url: "https://www.tiktok.com/"
   logo: /images/logos/tiktok.png
-  w: 96
-  h: 48
+  w: 89
+  h: 46
 
 - name: Carnegie Mellon University
   url: "https://www.cmu.edu/"
   logo: /images/logos/cmu.png
-  w: 110
-  h: 48
+  w: 159
+  h: 46
 
 - name: University of Southern California
   url: "https://www.usc.edu/"
   logo: /images/logos/usc.png
-  w: 126
-  h: 48
+  w: 117
+  h: 46
 
 - name: Indian Institute of Science
   url: "https://iisc.ac.in/"
   logo: /images/logos/iisc.png
-  w: 57
-  h: 48
+  w: 52
+  h: 46
 
 - name: Indian Institute of Technology Patna
   url: "https://www.iitp.ac.in/"
   logo: /images/logos/iit-patna.png
-  w: 52
-  h: 48
+  w: 48
+  h: 46
